@@ -1,0 +1,92 @@
+:root {
+    --primary-bg: #246470eb;
+    --button-colour: #2d5d65;
+    --primary-font: "Faculty Glyphic", sans-serif;
+    --button-hover: #2d5d65;
+    --button-color2: #43cee676;
+    --secondary-font: #c86c03;
+}
+
+body {
+    font-family: var(--primary-font);
+    color: #1f1407;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: var(--primary-bg);
+}
+
+h1{
+    margin-top: 10px;
+    margin-bottom: 10px;
+    padding: 40px 19px;
+    font-weight: 300;
+    font-style: italic;
+}
+
+.info1{
+    padding: 10px 20px;
+}
+
+.analysis-form {
+    margin: 20px;
+}
+
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #f51515;
+    border-radius: 4px;
+    resize: vertical;
+    font-family: "Roboto", sans-serif;
+    font-size: large;
+}
+
+button {
+    padding: 10px 20px;
+    margin-top: 20px;
+    background-color: var(--button-color2);
+    color: white;
+    font-family: var(--primary-font);
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: var(--button-hover);
+}
+
+.sentiment-result {
+    margin-top: 20px;
+    padding: 15px;
+    border: 1px solid #d62323;
+    border-radius: 4px;
+    display: none;
+}
+
+.positive {
+    background-color: #090a0a;
+    border-color: #c3e6cb;
+}
+
+.negative {
+    background-color: #050404;
+    border-color: #040404;
+}
+
+.neutral {
+    background-color: #0b0b0c;
+    border-color: #d6d8db;
+}
+
+.back-link {
+    display: inline-block;
+    margin-top: 20px;
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+}
+.back-link:hover {
+    text-decoration: underline;
+}
